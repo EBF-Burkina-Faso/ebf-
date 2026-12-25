@@ -1,0 +1,173 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>EBF Burkina, viande à Bobo-Dioulasso</title>
+<meta name="claude:search" content="Site d’EBF Burkina, vendeur de viande à Bobo-Dioulasso. On choisit ses quantités et on envoie la commande par WhatsApp.">
+<meta name="description" content="Bœuf, mouton, volaille et boyaux à Bobo-Dioulasso, au détail et en gros.">
+<link rel="icon" href="img/logo.jpg">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Barlow:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f5f4ed;--fg:#17251d;--card:#fff;--red:#176044;--gold:#d9ad45;color-scheme:light;box-sizing:border-box;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#101b16;--fg:#f5f3e9;--card:#192820;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#101b16;--fg:#f5f3e9;--card:#192820;color-scheme:dark}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth;scroll-padding-top:80px}body{background:var(--bg);color:var(--fg);font:17px/1.55 Barlow,sans-serif}
+h1,h2,h3{font-family:'Barlow Condensed',sans-serif;line-height:.98}h1{font-size:clamp(3rem,9vw,7rem);max-width:11ch}h2{font-size:clamp(2.2rem,5vw,3.4rem);margin-bottom:28px}h3{font-size:1.7rem;margin:14px 16px 4px}
+img{max-width:100%;display:block}a{color:inherit}section,footer{padding:72px max(20px,(100% - 1120px)/2)}
+header{position:sticky;top:env(safe-area-inset-top,0);z-index:9;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:8px max(16px,(100% - 1120px)/2);background:color-mix(in srgb,var(--bg) 82%,transparent);backdrop-filter:blur(14px)}
+header img{width:66px;background:#fff;border-radius:8px;padding:3px}nav{display:flex;gap:18px;flex-wrap:wrap}nav a{text-decoration:none;font-weight:600}
+.hero{min-height:560px;display:flex;flex-direction:column;justify-content:flex-end;align-items:flex-start;gap:20px;color:#fff;background:linear-gradient(90deg,#000d,#0006 60%,#0002),url(img/steak.jpg) center/cover;margin:0 10px;border-radius:24px;padding:48px max(20px,(100% - 1120px)/2)}
+.btn{display:inline-block;background:var(--red);color:#fff;border:0;border-radius:99px;padding:14px 26px;font:600 1.05rem Barlow,sans-serif;text-decoration:none;cursor:pointer}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:20px}.card{background:var(--card);border-radius:20px;overflow:hidden;display:flex;flex-direction:column;border:1px solid #8883}
+.pic{aspect-ratio:1;background:#fff}.pic img{width:100%;height:100%;object-fit:cover}.card p{margin:0 16px 14px;flex:1}
+.step{display:flex;justify-content:space-between;align-items:center;margin:0 12px 14px;font-weight:600}.step button{width:44px;height:44px;border-radius:50%;border:0;background:var(--red);color:#fff;font-size:1.5rem;cursor:pointer}
+.gal{columns:3 220px;column-gap:14px}.gal img{width:100%;border-radius:16px;margin-bottom:14px}
+.dark{background:#17110f;color:#fff}ol{padding-left:22px;display:grid;gap:14px;font-size:1.2rem}
+form{display:grid;gap:14px;max-width:600px;background:var(--card);padding:24px;border-radius:20px;border:1px solid #8883}label{display:grid;gap:4px;font-weight:600}input,select,textarea{font:inherit;width:100%;padding:12px;border-radius:10px;border:1px solid #8886;background:var(--bg);color:var(--fg)}
+#sum{white-space:pre-line;font-weight:600}
+details{border-bottom:1px solid #8885;padding:16px 0;max-width:700px}summary{font-weight:600;cursor:pointer}
+#bar{position:fixed;right:14px;bottom:0;margin-bottom:calc(14px + env(safe-area-inset-bottom,0px));z-index:10;background:#128c4b;box-shadow:0 8px 24px #0005}
+footer{background:#000;color:#fff;padding-bottom:110px}:focus-visible{outline:3px solid var(--gold)}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.ic{width:1.3em;height:1.3em;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none;vertical-align:-.25em}
+.btn{display:inline-flex;align-items:center;gap:9px;justify-content:center;transition:transform .2s,box-shadow .2s}.btn:hover{transform:translateY(-3px);box-shadow:0 10px 24px #0004}
+nav a{display:inline-flex;gap:6px;align-items:center;transition:color .2s}nav a:hover{color:var(--red)}
+.feat{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;padding-top:28px;padding-bottom:0}.feat div{display:flex;gap:14px;align-items:center;font-weight:600}.feat .ic{width:52px;height:52px;padding:12px;border-radius:50%;background:var(--gold);color:#17110f}
+.card{transition:transform .3s,box-shadow .3s}.card:hover{transform:translateY(-8px);box-shadow:0 18px 36px #0003}.pic{overflow:hidden}.pic img,.gal img{transition:transform .5s}.card:hover .pic img{transform:scale(1.08)}.gal img:hover{transform:scale(1.03)}
+.step button:active{transform:scale(.85)}.pop{animation:pop .35s}@keyframes pop{50%{transform:scale(1.35)}}
+.hero>*{animation:up .8s both}.hero>p{animation-delay:.2s}.hero>a{animation-delay:.4s}@keyframes up{from{opacity:0;transform:translateY(30px)}}
+.rv{opacity:0;transform:translateY(34px)}.rv.on{opacity:1;transform:none;transition:opacity .7s,transform .7s}
+#bar{animation:ring 3s infinite}@keyframes ring{0%{box-shadow:0 0 0 0 #128c4baa}60%,100%{box-shadow:0 0 0 16px #128c4b00}}
+footer{border-top:5px solid var(--gold)}.fg{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:36px}.fg h3{margin:0 0 14px;color:var(--gold)}.fg img{width:120px;background:#fff;border-radius:12px;padding:6px;margin-bottom:14px}.fg a,.fg p{display:flex;gap:10px;align-items:center;margin-bottom:12px;text-decoration:none;color:#ddd}.fg a:hover{color:var(--gold)}.end{border-top:1px solid #fff3;margin-top:30px;padding-top:18px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;font-size:.95rem;color:#bbb}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+:root,:root[data-theme=light],:root[data-theme=dark]{--bg:#101b16;--fg:#f5f3e9;--card:#192820;--red:#176044;--gold:#d9ad45;color-scheme:dark}
+body{background:radial-gradient(900px 600px at 100% 15%,#17604430,transparent),radial-gradient(800px 600px at 0 60%,#d9ad4518,transparent),var(--bg)}
+h2{width:fit-content;background:linear-gradient(90deg,#fff 20%,var(--gold),#d9ad45);-webkit-background-clip:text;background-clip:text;color:transparent}
+header{background:#101b16e8;border-bottom:2px solid var(--red)}nav a:hover{color:var(--gold)}
+.hero{background:linear-gradient(95deg,#071b12f2 10%,#176044b0 55%,#ff5a0030),url(img/steak.jpg) center/cover;box-shadow:0 24px 70px #17604455}
+.btn{background:linear-gradient(135deg,#21805b,#104b35);box-shadow:0 8px 26px #17604466}.btn:hover{box-shadow:0 12px 36px #d9ad4599}
+#bar{background:linear-gradient(135deg,#19c463,#0b7a40)}
+.feat div{background:var(--card);border:1px solid #d9ad4535;border-radius:16px;padding:14px}.feat .ic{background:linear-gradient(135deg,var(--gold),#ff6a00)}
+.card{border-color:#d9ad4535}.card:hover{border-color:var(--gold);box-shadow:0 18px 44px #17604466}.card h3{color:var(--gold)}
+.step button{background:linear-gradient(135deg,#21805b,#0d4932)}
+.dark{background:linear-gradient(120deg,#176044,#104b35 55%,#091b12)}.dark h2{background:none;color:#fff}ol li::marker{color:var(--gold);font-weight:800}
+form{border-color:#d9ad4555;box-shadow:0 20px 60px #17604430}input:focus,select:focus,textarea:focus{border-color:var(--gold)}
+summary::marker{color:var(--red)}footer{background:linear-gradient(180deg,#14080a,#000);border-image:linear-gradient(90deg,var(--red),var(--gold),var(--red)) 1;border-width:5px 0 0}
+.boy{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:36px;align-items:center}.boy>img{width:100%;height:520px;object-fit:cover;border-radius:24px;border:2px solid var(--gold);box-shadow:0 24px 70px #17604455}.boy p{margin-bottom:20px;font-size:1.15rem}.boy #okb{margin-top:14px;color:var(--gold)}
+.btn.alt{background:none;border:2px solid var(--gold);color:var(--gold);box-shadow:none}
+.fg a{overflow-wrap:anywhere}.gal img{cursor:zoom-in}
+dialog{margin:auto;border:0;padding:0;background:none;max-width:94vw}dialog img{max-height:88vh;border-radius:16px}dialog::backdrop{background:#000e}
+@media(max-width:600px){header{flex-direction:column;gap:4px}header img{width:48px}nav{justify-content:center;gap:12px;font-size:.95rem}nav .ic{display:none}html{scroll-padding-top:130px}.grid{grid-template-columns:1fr 1fr;gap:12px}.card h3{font-size:1.35rem;margin:10px 10px 4px}.card p{margin:0 10px 10px;font-size:.9rem}.step{margin:0 8px 10px;font-size:.9rem}.step button{width:38px;height:38px}.boy>img{height:380px}}
+
+/* --- Responsive improvements --- */
+html{width:100%;overflow-x:hidden;scroll-padding-top:100px}
+body{width:100%;min-width:320px;overflow-x:hidden}
+header{width:100%;min-height:76px;padding-inline:clamp(14px,4vw,32px)}
+header img{flex:0 0 auto}
+nav{min-width:0;align-items:center}
+nav a{white-space:nowrap}
+section,footer{padding-left:max(20px,calc((100% - 1120px)/2));padding-right:max(20px,calc((100% - 1120px)/2))}
+.hero{width:calc(100% - 20px);min-height:clamp(420px,66vw,650px);padding:clamp(28px,6vw,64px) max(20px,calc((100% - 1120px)/2))}
+.hero p{max-width:55ch;font-size:clamp(1rem,2vw,1.25rem)}
+.grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,245px),1fr))}
+.card{min-width:0}
+.card p{line-height:1.4}
+.step{gap:8px}
+.step output{text-align:center;min-width:3.5em}
+.step button{flex:0 0 44px}
+form{width:100%}
+input,select,textarea,button,a{touch-action:manipulation}
+button,.btn{min-height:44px}
+.gal{columns:3 240px}
+.boy{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.boy>img{height:clamp(300px,42vw,520px)}
+#bar{max-width:calc(100vw - 28px)}
+@media(max-width:760px){
+  html{scroll-padding-top:116px}
+  header{position:sticky;top:0;flex-wrap:wrap;justify-content:center;gap:8px;padding:8px 12px}
+  header img{width:48px}
+  nav{width:100%;justify-content:flex-start;flex-wrap:nowrap;overflow-x:auto;overscroll-behavior-inline:contain;scrollbar-width:thin;padding:3px 2px 7px;gap:18px;-webkit-overflow-scrolling:touch}
+  nav a{font-size:.94rem;flex:0 0 auto}
+  nav .ic{display:none}
+  section,footer{padding-top:52px;padding-bottom:52px;padding-left:20px;padding-right:20px}
+  .hero{min-height:480px;margin:0 8px;width:calc(100% - 16px);border-radius:18px;background-position:58% center}
+  .feat{grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;padding-top:22px;padding-bottom:0}
+  .feat div{flex-direction:column;align-items:flex-start;gap:8px;font-size:.9rem;padding:12px}
+  .feat .ic{width:40px;height:40px;padding:9px}
+  .boy{grid-template-columns:1fr;gap:22px}
+  .boy>img{height:min(72vw,390px);max-height:390px}
+  .gal{columns:2 150px;column-gap:10px}
+  .gal img{margin-bottom:10px;border-radius:12px}
+  .fg{grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 18px}
+  .fg>div:first-child{grid-column:1/-1}
+  .fg img{width:100px}
+  .end{font-size:.85rem}
+}
+@media(max-width:480px){
+  body{font-size:16px}
+  h1{font-size:clamp(2.7rem,13vw,4.2rem);max-width:10ch}
+  h2{font-size:clamp(2rem,10vw,2.7rem);margin-bottom:22px}
+  h3{font-size:1.4rem}
+  section,footer{padding:42px 16px}
+  .hero{min-height:430px;padding:28px 20px;gap:16px}
+  .hero .btn{width:100%}
+  .feat{grid-template-columns:1fr;gap:8px}
+  .feat div{flex-direction:row;align-items:center}
+  .feat .ic{width:38px;height:38px}
+  .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+  .card{border-radius:14px}
+  .pic{aspect-ratio:1/0.88}
+  .card h3{font-size:1.22rem;margin:9px 9px 4px;line-height:1.05}
+  .card p{font-size:.84rem;margin:0 9px 10px}
+  .step{margin:0 7px 9px;gap:5px;font-size:.82rem}
+  .step button{width:34px;height:34px;min-height:34px;flex-basis:34px;font-size:1.25rem}
+  .step output{min-width:0;flex:1;font-size:.8rem}
+  .boy>img{height:280px}
+  .boy p{font-size:1rem}
+  .boy .btn{width:100%}
+  ol{font-size:1.05rem;padding-left:21px}
+  form{padding:17px;border-radius:15px}
+  form .btn{width:100%}
+  .gal{columns:2 120px}
+  .fg{grid-template-columns:1fr;gap:20px}
+  .fg>div:first-child{grid-column:auto}
+  footer{padding-bottom:105px}
+  #bar{right:12px;bottom:calc(8px + env(safe-area-inset-bottom,0px));left:12px;width:auto;justify-content:center}
+}
+@media(max-width:350px){
+  .grid{grid-template-columns:1fr}
+  nav{gap:14px}
+  nav a{font-size:.88rem}
+  .end{flex-direction:column}
+}
+@media(hover:none){.card:hover{transform:none;box-shadow:none}.card:hover .pic img{transform:none}.btn:hover{transform:none}}
+
+</style></head><body>
+<header id="top"><img src="img/logo.jpg" alt="Établissement Boly et Frères"><nav><a href="#boyaux">Boyaux</a><a href="#produits"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8l9-5 9 5v8l-9 5-9-5zM3 8l9 5 9-5M12 13v8"/></svg>Produits</a><a href="#galerie">Galerie</a><a href="#commande"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2l2.500 11h10l2.500-8H6M9 20h.01M17 20h.01"/></svg>Commander</a><a href="#contact"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.500 1.500a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>Contact</a></nav></header>
+<section class="hero"><h1>Le bon repas commence par le bon choix.</h1><p>Viande à Bobo-Dioulasso, au détail comme en gros. Livraison en 1h.</p><a class="btn" href="#produits"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2l2.500 11h10l2.500-8H6M9 20h.01M17 20h.01"/></svg>Choisir ma viande</a></section>
+<section class="feat"><div><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h11v10H3zM14 10h4l3 3v3h-7M7 19a1.500 1.500 0 1 0 0-3 1.500 1.500 0 0 0 0 3zM17 19a1.500 1.500 0 1 0 0-3 1.500 1.500 0 0 0 0 3z"/></svg>Livraison en 1h</div><div><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8l9-5 9 5v8l-9 5-9-5zM3 8l9 5 9-5M12 13v8"/></svg>Détail et gros</div><div><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 11.500a8.500 8.500 0 0 1-12.600 7.400L3 21l2.100-5.400A8.500 8.500 0 1 1 21 11.500z"/></svg>Commande WhatsApp</div></section>
+<section id="produits"><h2>Choisissez vos quantités</h2><div class="grid"><article class="card"><div class="pic"><img src="img/cubes.jpg" alt="Bœuf" loading="lazy"></div><h3>Bœuf</h3><p>Cubes, tranches et morceaux pour sauces et grillades.</p><div class="step" data-n="Bœuf" data-u="kg"><button type="button" data-d="-1" aria-label="Retirer Bœuf">−</button><output aria-live="polite">0 kg</output><button type="button" data-d="1" aria-label="Ajouter Bœuf">+</button></div></article><article class="card"><div class="pic"><img src="img/mouton.jpg" alt="Mouton et agneau" loading="lazy"></div><h3>Mouton et agneau</h3><p>Au détail, en gros ou pour vos cérémonies.</p><div class="step" data-n="Mouton et agneau" data-u="kg"><button type="button" data-d="-1" aria-label="Retirer Mouton et agneau">−</button><output aria-live="polite">0 kg</output><button type="button" data-d="1" aria-label="Ajouter Mouton et agneau">+</button></div></article><article class="card"><div class="pic"><img src="img/poulet.jpg" alt="Volaille" loading="lazy"></div><h3>Volaille</h3><p>Poulets prêts à cuisiner.</p><div class="step" data-n="Volaille" data-u="pièce"><button type="button" data-d="-1" aria-label="Retirer Volaille">−</button><output aria-live="polite">0 pièce</output><button type="button" data-d="1" aria-label="Ajouter Volaille">+</button></div></article><article class="card"><div class="pic"><img src="img/tripes.jpg" alt="Boyaux et tripes" loading="lazy"></div><h3>Boyaux et tripes</h3><p>Selon les arrivages du jour.</p><div class="step" data-n="Boyaux et tripes" data-u="kg"><button type="button" data-d="-1" aria-label="Retirer Boyaux et tripes">−</button><output aria-live="polite">0 kg</output><button type="button" data-d="1" aria-label="Ajouter Boyaux et tripes">+</button></div></article></div></section>
+<section id="boyaux" class="boy"><img src="img/tripes.jpg" alt="Boyaux et tripes préparés sur une planche"><div><h2>Boyaux et tripes</h2><p>Une spécialité d’EBF, pour vos sauces, grillades et repas de fête. Au détail comme en gros, selon les arrivages du jour.</p><button type="button" class="btn" id="addb">Ajouter 1 kg à ma commande</button><p id="okb" role="status"></p></div></section>
+<section class="dark"><h2>Commander en trois étapes</h2><ol><li>Ajoutez les viandes et les quantités.</li><li>Indiquez votre nom et votre quartier.</li><li>Envoyez sur WhatsApp : EBF confirme la disponibilité et le prix du jour.</li></ol></section>
+<section id="galerie"><h2>De l’élevage à l’assiette</h2><div class="gal"><img src="img/gigot.jpg" alt="Gigot rôti et frites" loading="lazy"><img src="img/vache.jpg" alt="Vache au pâturage" loading="lazy"><img src="img/etal.jpg" alt="Viande à l’étal" loading="lazy"><img src="img/roti.jpg" alt="Poulet à la broche" loading="lazy"><img src="img/zebu.jpg" alt="Zébu" loading="lazy"><img src="img/camion.jpg" alt="Camion frigorifique" loading="lazy"></div></section>
+<section id="commande"><h2>Votre commande</h2><form id="f"><p id="sum">Panier vide : ajoutez une viande ou décrivez votre besoin ci-dessous.</p><label><span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM4 21a8 8 0 0 1 16 0"/></svg> Votre nom</span><input id="n" required autocomplete="name"></label><label><span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6.2 7-11a7 7 0 1 0-14 0c0 4.800 7 11 7 11zM12 12.500a2.500 2.500 0 1 0 0-5 2.500 2.500 0 0 0 0 5z"/></svg> Quartier de livraison</span><input id="l" required></label><label>Vous commandez pour<select id="k"><option>Ménage</option><option>Restaurant</option><option>Hôtel</option><option>Événement</option><option>Service traiteur</option></select></label><label>Précisions (découpe, heure…)<textarea id="m" rows="3"></textarea></label><label>Numéro WhatsApp<select id="t"><option value="22675202100">+226 75 20 21 00</option><option value="22670976967">+226 70 97 69 67</option></select></label><button class="btn"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 11.500a8.500 8.500 0 0 1-12.600 7.400L3 21l2.100-5.400A8.500 8.500 0 1 1 21 11.500z"/></svg>Envoyer sur WhatsApp</button><button type="button" class="btn alt" id="mail">✉ Envoyer par e-mail</button><a id="gm" hidden>Si votre messagerie ne s’est pas ouverte, touchez ici.</a><p id="err" role="alert"></p><a id="go" target="_blank" rel="noopener" hidden>Si WhatsApp ne s’est pas ouvert, touchez ici.</a></form></section>
+<section><h2>Questions fréquentes</h2><details><summary>Quels sont les prix ?</summary><p>Ils sont communiqués chaque jour sur WhatsApp.</p></details><details><summary>Vendez-vous en gros ?</summary><p>Oui, au détail comme en gros.</p></details><details><summary>Livrez-vous ?</summary><p>Oui, à Bobo-Dioulasso, en 1h.</p></details></section>
+<footer id="contact"><div class="fg"><div><img src="img/logo.jpg" alt="Logo EBF"><p>La force du commerce, la qualité en plus.</p></div>
+<div><h3>Navigation</h3><a href="#produits"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8l9-5 9 5v8l-9 5-9-5zM3 8l9 5 9-5M12 13v8"/></svg>Nos viandes</a><a href="#galerie">Galerie</a><a href="#commande"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2l2.500 11h10l2.500-8H6M9 20h.01M17 20h.01"/></svg>Commander</a></div>
+<div><h3>Contact</h3><p><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6.2 7-11a7 7 0 1 0-14 0c0 4.800 7 11 7 11zM12 12.500a2.500 2.500 0 1 0 0-5 2.500 2.500 0 0 0 0 5z"/></svg>Bobo-Dioulasso, Burkina Faso</p><a href="tel:+22675202100"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.500 1.500a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>+226 75 20 21 00</a><a href="mailto:bolyjumeau@gmail.com">✉ bolyjumeau@gmail.com</a><a href="tel:+22670976967"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.500 1.500a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>+226 70 97 69 67</a><a href="https://wa.me/22675202100" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 11.500a8.500 8.500 0 0 1-12.600 7.400L3 21l2.100-5.400A8.500 8.500 0 1 1 21 11.500z"/></svg>Écrire sur WhatsApp</a></div>
+<div><h3>Activités</h3><p>Approvisionnement en viande</p><p>Import et export</p><p>Commerce général</p></div></div>
+<div class="end"><span>© 2026 Établissement Boly et Frères</span><a href="#top">Retour en haut ↑</a></div></footer>
+<a class="btn" id="bar" href="#commande"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2l2.500 11h10l2.500-8H6M9 20h.01M17 20h.01"/></svg><span id="bt">Commander</span></a>
+<script>
+var $=i=>document.getElementById(i),c={};
+document.querySelectorAll('.step').forEach(s=>s.onclick=e=>{var d=+e.target.dataset.d;if(!d)return;var n=s.dataset.n,u=s.dataset.u,q=Math.max(0,(c[n]?c[n].q:0)+d);c[n]={q:q,u:u};if(!q)delete c[n];s.querySelector('output').textContent=q+' '+u+(u=='pièce'&&q>1?'s':'');draw()});
+function lines(){return Object.keys(c).map(n=>'- '+n+' : '+c[n].q+' '+c[n].u+(c[n].u=='pièce'&&c[n].q>1?'s':'')).join('\n')}
+function draw(){var k=Object.keys(c).length;$('sum').textContent=k?lines():'Panier vide : ajoutez une viande ou décrivez votre besoin ci-dessous.';$('bt').textContent=k?'Voir ma commande ('+k+')':'Commander';$('err').textContent=''}
+['n','l'].forEach(i=>{try{$(i).value=localStorage.getItem(i)||''}catch(e){}});
+$('f').onsubmit=e=>{e.preventDefault();var m=$('m').value.trim();if(!lines()&&!m){$('err').textContent='Ajoutez une viande ou écrivez votre besoin dans les précisions.';return}
+['n','l'].forEach(i=>{try{localStorage.setItem(i,$(i).value)}catch(e){}});
+var u='https://wa.me/'+$('t').value+'?text='+encodeURIComponent('Bonjour EBF, je voudrais commander.\n'+lines()+'\nNom : '+$('n').value+'\nQuartier : '+$('l').value+'\nPour : '+$('k').value+(m?'\nPrécisions : '+m:''));$('go').href=u;$('go').hidden=false;window.open(u,'_blank')};
+if('IntersectionObserver' in window){var io=new IntersectionObserver(l=>l.forEach(x=>{if(x.isIntersecting){x.target.classList.add('on');io.unobserve(x.target)}}),{threshold:.08});document.querySelectorAll('h2,.card,ol li,.gal img,form,details,.fg>div,.feat div').forEach(el=>{el.classList.add('rv');io.observe(el);el.addEventListener('transitionend',e=>{if(e.propertyName=='transform'&&e.target==el)el.classList.remove('rv','on')})})}
+document.querySelectorAll('.step').forEach(s=>s.addEventListener('click',e=>{if(!e.target.closest('button'))return;var o=s.querySelector('output');o.classList.remove('pop');void o.offsetWidth;o.classList.add('pop')}));
+$('addb').onclick=()=>{document.querySelector('.step[data-n="Boyaux et tripes"] [data-d="1"]').click();$('okb').textContent='Dans votre commande : '+c['Boyaux et tripes'].q+' kg'};
+$('mail').onclick=()=>{if(!$('f').reportValidity())return;var m=$('m').value.trim();if(!lines()&&!m){$('err').textContent='Ajoutez une viande ou écrivez votre besoin dans les précisions.';return}
+var u='mailto:bolyjumeau@gmail.com?subject='+encodeURIComponent('Commande EBF de '+$('n').value)+'&body='+encodeURIComponent('Bonjour EBF, je voudrais commander.\n'+lines()+'\nNom : '+$('n').value+'\nQuartier : '+$('l').value+'\nPour : '+$('k').value+(m?'\nPrécisions : '+m:''));$('gm').href=u;$('gm').hidden=false;$('gm').click()};
+var dg=document.createElement('dialog');document.body.appendChild(dg);dg.onclick=()=>dg.close();document.querySelectorAll('.gal img').forEach(g=>g.onclick=()=>{dg.innerHTML='';dg.appendChild(g.cloneNode()).className='';dg.showModal()});
+</script></body></html>
